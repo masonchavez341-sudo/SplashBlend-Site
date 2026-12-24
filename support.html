@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SplashBlend: Support</title>
+<style>
+/* Colors only. Palette: Mason's pick, "04. Lavender" from instagram.com/p/DgZPXN1GE8f
+   (#4B2E83 #6C44D9 #9671F6 #BCA6FF #DDD0FF #F5F2FF). The near-black and in-between shades are derived from it.
+   Contrast is checked by tests/colors.test.cjs. */
+:root{color-scheme:light;
+  --bg:#F5F2FF;--panel:#FFFFFF;--panel2:#E8E0FF;--field:#FFFFFF;--selbg:#DDD0FF;--ink:#24143F;--mute:#5F5186;--line:#C9BBF0;
+  --main:#6C44D9;--mainInk:#FFFFFF;--ok:#1F6B45;--bad:#B3261E;--warn:#8A4B00;--chip:#24143FE0;--chipInk:#F5F2FF;--fuel:#9671F6;--fuel2:#DDD0FF}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+  --bg:#150D27;--panel:#22163E;--panel2:#31215A;--field:#1B1132;--selbg:#4B2E83;--ink:#F5F2FF;--mute:#BCA6FF;--line:#4B3A7A;
+  --main:#9671F6;--mainInk:#150D27;--ok:#7FD6A6;--bad:#FF9C93;--warn:#F2BE73;--chip:#0C0718E0;--chipInk:#F5F2FF;--fuel:#9671F6;--fuel2:#4B2E83}}
+:root[data-theme=dark]{color-scheme:dark;
+  --bg:#150D27;--panel:#22163E;--panel2:#31215A;--field:#1B1132;--selbg:#4B2E83;--ink:#F5F2FF;--mute:#BCA6FF;--line:#4B3A7A;
+  --main:#9671F6;--mainInk:#150D27;--ok:#7FD6A6;--bad:#FF9C93;--warn:#F2BE73;--chip:#0C0718E0;--chipInk:#F5F2FF;--fuel:#9671F6;--fuel2:#4B2E83}
+
+*{box-sizing:border-box}html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,nav{max-width:680px;margin:0 auto;padding:0 12px}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:4px 18px;min-height:48px;flex-wrap:wrap}
+nav b{margin-right:auto;font-size:20px;font-weight:750;letter-spacing:-.3px}
+a{color:var(--ink);text-decoration-color:var(--mute);text-underline-offset:4px;overflow-wrap:anywhere}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+main{padding-bottom:64px}
+h1{font-size:26px;letter-spacing:-.4px;line-height:1.15;margin:24px 0 6px}
+h2{font-size:17px;font-weight:650;margin:24px 0 4px}
+p{margin:6px 0 10px}.mute{color:var(--mute);font-size:14px}
+.stats{display:flex;justify-content:space-between;gap:10px;margin:20px 0 4px}
+.stats b{display:block;font-size:clamp(30px,10.6vw,48px);line-height:1.05;font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:24px 0}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+</style>
+</head>
+<body>
+<header><nav><b><a href="index.html" style="text-decoration:none">SplashBlend</a></b><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Support</h1>
+<p>Need help? Email <a href="mailto:CourseKitPaceNotes@gmail.com">CourseKitPaceNotes@gmail.com</a> with your iPhone model, your iOS version and what you were doing.</p>
+<h2>What do I need before I fill up?</h2>
+<p>Your tank size, how much fuel is in it, the ethanol % of that fuel, and the ethanol % of the E85 and 91 at the pump. An ethanol test bottle gives you the percentages. Follow the steps that came with your bottle.</p>
+<h2>Why test the E85?</h2>
+<p>The number on the pump isn't exact. In the US, E85 can hold <a href="https://afdc.energy.gov/fuels/ethanol-e85">51% to 83% ethanol</a>, depending on place and season.</p>
+<h2>Why does 91 count as 10%?</h2>
+<p>California gasoline is commonly blended with up to 10% ethanol. Save a test of your own 91 in Fuel tests and the app uses that instead.</p>
+<h2>It says it can't reach my target</h2>
+<p>There isn't enough room in the tank to get there. The app shows the closest blend. Run the tank lower and try again.</p>
+<h2>How is the blend worked out?</h2>
+<p>The app adds up the gallons of ethanol already in the tank and in each fuel you pump, then divides by the total gallons. The result is only as good as your readings.</p>
+<h2>My data isn't on my new iPhone</h2>
+<p>Check that both phones use the same Apple Account and that iCloud is on for SplashBlend in the Settings app. It can take a few minutes to arrive.</p>
+<h2>What blend can my car run?</h2>
+<p>The app can't tell you. Ask your tuner, or check your car's manual. Only run a blend your fuel system and tune are set up for.</p>
+</main>
+</body>
+</html>

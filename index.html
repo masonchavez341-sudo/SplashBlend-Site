@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SplashBlend: E85 and 91 blend calculator</title>
+<style>
+/* Colors only. Palette: Mason's pick, "04. Lavender" from instagram.com/p/DgZPXN1GE8f
+   (#4B2E83 #6C44D9 #9671F6 #BCA6FF #DDD0FF #F5F2FF). The near-black and in-between shades are derived from it.
+   Contrast is checked by tests/colors.test.cjs. */
+:root{color-scheme:light;
+  --bg:#F5F2FF;--panel:#FFFFFF;--panel2:#E8E0FF;--field:#FFFFFF;--selbg:#DDD0FF;--ink:#24143F;--mute:#5F5186;--line:#C9BBF0;
+  --main:#6C44D9;--mainInk:#FFFFFF;--ok:#1F6B45;--bad:#B3261E;--warn:#8A4B00;--chip:#24143FE0;--chipInk:#F5F2FF;--fuel:#9671F6;--fuel2:#DDD0FF}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+  --bg:#150D27;--panel:#22163E;--panel2:#31215A;--field:#1B1132;--selbg:#4B2E83;--ink:#F5F2FF;--mute:#BCA6FF;--line:#4B3A7A;
+  --main:#9671F6;--mainInk:#150D27;--ok:#7FD6A6;--bad:#FF9C93;--warn:#F2BE73;--chip:#0C0718E0;--chipInk:#F5F2FF;--fuel:#9671F6;--fuel2:#4B2E83}}
+:root[data-theme=dark]{color-scheme:dark;
+  --bg:#150D27;--panel:#22163E;--panel2:#31215A;--field:#1B1132;--selbg:#4B2E83;--ink:#F5F2FF;--mute:#BCA6FF;--line:#4B3A7A;
+  --main:#9671F6;--mainInk:#150D27;--ok:#7FD6A6;--bad:#FF9C93;--warn:#F2BE73;--chip:#0C0718E0;--chipInk:#F5F2FF;--fuel:#9671F6;--fuel2:#4B2E83}
+
+*{box-sizing:border-box}html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,nav{max-width:680px;margin:0 auto;padding:0 12px}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:4px 18px;min-height:48px;flex-wrap:wrap}
+nav b{margin-right:auto;font-size:20px;font-weight:750;letter-spacing:-.3px}
+a{color:var(--ink);text-decoration-color:var(--mute);text-underline-offset:4px;overflow-wrap:anywhere}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+main{padding-bottom:64px}
+h1{font-size:26px;letter-spacing:-.4px;line-height:1.15;margin:24px 0 6px}
+h2{font-size:17px;font-weight:650;margin:24px 0 4px}
+p{margin:6px 0 10px}.mute{color:var(--mute);font-size:14px}
+.stats{display:flex;justify-content:space-between;gap:10px;margin:20px 0 4px}
+.stats b{display:block;font-size:clamp(30px,10.6vw,48px);line-height:1.05;font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:24px 0}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+</style>
+</head>
+<body>
+<header><nav><b><a href="index.html" style="text-decoration:none">SplashBlend</a></b><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Know what to pump before you pump it</h1>
+<p>SplashBlend is an iPhone app that works out how many gallons of E85 and how many of 91 get your tank to the ethanol blend you want.</p>
+<div class="stats"><div><b>3.65</b><span>gal of E85</span></div><div><b>8.35</b><span>gal of 91</span></div><div><b>E30</b><span>in the tank</span></div></div>
+<p class="mute">Example: a 16 gallon tank with 4 gallons of E30 left, filled to full with E85 that tests at 78% and 91 that tests at 9%.</p>
+<div class="shots"><img src="fill.png" width="660" height="1434" alt="The Fill up screen with gallons of E85 and 91 worked out"><img src="tests.png" width="660" height="1434" alt="The Fuel tests screen with saved 91 and E85 readings"></div>
+<h2>Uses your own test readings</h2>
+<p>Read the ethanol percentage off your test bottle and save it. Until you test your 91, the app counts it as 10% ethanol.</p>
+<h2>Fill it your way</h2>
+<p>Fill to full, stop at a percentage of the tank, or pump a set number of gallons. If a target can't be reached on this fill, the app says so and shows the closest blend.</p>
+<h2>Remembers your cars</h2>
+<p>Save several cars with their tank sizes. After each fill the app remembers the new blend. Your data stays on your iPhone and in your own iCloud.</p>
+<h2>One price</h2>
+<p>Pay once. No subscription, no ads, no account.</p>
+<p class="mute">Only run a blend your car's fuel system and tune are set up for.</p>
+</main>
+</body>
+</html>
