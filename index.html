@@ -34,6 +34,8 @@ p{margin:6px 0 10px}.mute{color:var(--mute);font-size:14px}
 .stats b{display:block;font-size:clamp(30px,10.6vw,48px);line-height:1.05;font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .stats span{font-size:14px;color:var(--mute)}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:24px 0}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+.get{display:flex;align-items:center;justify-content:center;min-height:64px;margin:16px 0 6px;padding:8px 16px;border-radius:8px;background:var(--main);color:var(--mainInk);font-size:20px;font-weight:750;text-align:center;text-decoration:none}
+.get:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -41,6 +43,8 @@ p{margin:6px 0 10px}.mute{color:var(--mute);font-size:14px}
 <main>
 <h1>Know what to pump before you pump it</h1>
 <p>SplashBlend is an iPhone app that works out how many gallons of E85 and how many of 91 get your tank to the ethanol blend you want.</p>
+<a class="get" href="https://apps.apple.com/us/app/splashblend-e85-calculator/id6851874364">Get it on the App Store</a>
+<p class="mute">$2.99, one time. For iPhone, in the US App Store.</p>
 <div class="stats"><div><b>3.65</b><span>gal of E85</span></div><div><b>8.35</b><span>gal of 91</span></div><div><b>E30</b><span>in the tank</span></div></div>
 <p class="mute">Example: a 16 gallon tank with 4 gallons of E30 left, filled to full with E85 that tests at 78% and 91 that tests at 9%.</p>
 <div class="shots"><img src="fill.png" width="660" height="1434" alt="The Fill up screen with gallons of E85 and 91 worked out"><img src="tests.png" width="660" height="1434" alt="The Fuel tests screen with saved 91 and E85 readings"></div>
